@@ -1,4 +1,7 @@
-"""Entry for make.fun bounty u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192."""
+"""Entry for make.fun bounty u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192.
+
+Writes the alarm-clock entry text to entry.txt in the output directory.
+"""
 import os
 from pathlib import Path
 
